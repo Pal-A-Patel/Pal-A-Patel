@@ -30,7 +30,7 @@
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🌱</h3>
-      <b><a href="https://github.com/Pal-A-Patel/weedsgalore-unet">WeedsGalore U-Net</a></b>
+      <b><a href="https://github.com/Pal-A-Patel/weedsgalore-u-net">WeedsGalore U-Net</a></b>
       <p>An AI that finds weeds using<br><b>light you can't see</b>.</p>
       <h2>26 / 26</h2>
       <sub>test images improved by<br>adding invisible light</sub>

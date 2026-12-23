@@ -23,21 +23,21 @@
   <tr>
     <td width="33%" valign="top" align="center">
       <h3>🛡️</h3>
-      <b><a href="https://github.com/Pal-A-Patel/monoguard-iot">MonoGuard-IoT</a></b>
+      <b><a href="https://github.com/Pal-A-Patel/MonoGuard-IoT">MonoGuard-IoT</a></b>
       <p>An attack detector that hackers<br><b>can't switch off</b>.</p>
       <h2>0</h2>
       <sub>alarms lost to padding attacks<br>(the original design lost 464)</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🌱</h3>
-      <b><a href="https://github.com/Pal-A-Patel/weedsgalore-u-net">WeedsGalore U-Net</a></b>
+      <b><a href="https://github.com/Pal-A-Patel/WeedsGalore-U-Net">WeedsGalore U-Net</a></b>
       <p>An AI that finds weeds using<br><b>light you can't see</b>.</p>
       <h2>26 / 26</h2>
       <sub>test images improved by<br>adding invisible light</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🌐</h3>
-      <b><a href="https://github.com/Pal-A-Patel/network-reliability-ml">Network Reliability ML</a></b>
+      <b><a href="https://github.com/Pal-A-Patel/Network-Reliability-ML">Network Reliability ML</a></b>
       <p>Will your message get through?<br><b>AI answers instantly</b>.</p>
       <h2>~100×</h2>
       <sub>faster than the exact math<br>on large networks</sub>
@@ -49,12 +49,10 @@
 
 ### 🧩 More projects
 
-- 🅿️ **[Parking Lot System](https://github.com/Pal-A-Patel/ParkingLotSystem)**: runs on a Raspberry Pi
-- 📶 **[Signal Health Tracker](https://github.com/Pal-A-Patel/SignalHealthTracker)**: tracks signal health in Python
-- ✅ **[DUT Verification](https://github.com/Pal-A-Patel/-VerificationOfDUT)**: tests a hardware design with SystemVerilog/UVM
-- 🎗️ **[Cancer Donation Website](https://github.com/Pal-A-Patel/CancerDonationWebsite)**: donor and staff pages with a Node.js backend
-- 🧮 **[Algorithms](https://github.com/Pal-A-Patel/Algorithms)**: AVL tree, BST, linked lists, stack and queue from scratch
-- 🔌 **[Digital Design Labs](https://github.com/Pal-A-Patel/CME-433)**: Verilog
+- 📡 **[RF Signal Anomaly Detection](https://github.com/Pal-A-Patel/rf-signal-anomaly-detection)**: an LSTM autoencoder that flags unusual radio signals
+- 🅿️ **[Smart Parking IoT](https://github.com/Pal-A-Patel/smart-parking-iot)**: Raspberry Pi parking lot with a live dashboard over MQTT
+- ✅ **[UVM ALU Verification](https://github.com/Pal-A-Patel/uvm-alu-verification)**: a UVM testbench that caught bugs in an 8-bit ALU
+- 🧮 **[Data Structures in Python](https://github.com/Pal-A-Patel/data-structures-python)**: AVL tree, BST, linked lists, stack and queue from scratch
 
 ---
 

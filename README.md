@@ -39,7 +39,7 @@
       <h3>🌐</h3>
       <b><a href="https://github.com/Pal-A-Patel/Network-Reliability-ML">Network Reliability ML</a></b>
       <p>Will your message get through?<br><b>AI answers instantly</b>.</p>
-      <h2>~100×</h2>
+      <h2>95×</h2>
       <sub>faster than the exact math<br>on large networks</sub>
     </td>
   </tr>
